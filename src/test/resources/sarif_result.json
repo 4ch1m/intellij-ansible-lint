@@ -6,7 +6,7 @@
             "tool": {
                 "driver": {
                     "name": "ansible-lint",
-                    "version": "26.6.0",
+                    "version": "26.11.1",
                     "informationUri": "https://github.com/ansible/ansible-lint",
                     "rules": [
                         {

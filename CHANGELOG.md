@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+## 1.13.0 - 2026-12-04
+
+### Fixed
+
+- missing dependencies to "com.fasterxml.jackson"; due to changes in IntelliJ `2026.3`
+
+### Changed
+
+- required IDE version >= `2026.3`
+- updated test-tools/-resources
+- Gradle-wrapper update
+- dependency updates
+
 ## 1.12.1 - 2026-07-16
 
 ### Changed

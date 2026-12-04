@@ -10,10 +10,9 @@ import kotlin.io.path.Path
 import kotlin.io.path.pathString
 
 class AnsibleLintCommandLineWSL(private val settings: AnsibleLintSettings = AnsibleLintSettings()) : AnsibleLintCommandLine() {
-    inner class WSLPathException(path: String) : Exception("Unable to create WSL-path for: $path")
+    class WSLPathException(path: String) : Exception("Unable to create WSL-path for: $path")
 
     private val wslDistributionManager = WslDistributionManager.getInstance()
-
     private var wslDistribution: WSLDistribution
 
     init {
